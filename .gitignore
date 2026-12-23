@@ -1,0 +1,56 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.test-deps/
+.env
+
+# Local IDE and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Raw/processed data and generated artefacts
+data/raw/**
+data/processed/**
+results/**
+figures/**
+checkpoints/**
+
+# Keep the empty repository structure
+!data/raw/.gitkeep
+!data/processed/
+!data/processed/brfss/
+!data/processed/brfss/.gitkeep
+!data/processed/brfss_oot/
+!data/processed/brfss_oot/.gitkeep
+!data/processed/nhanes/
+!data/processed/nhanes/.gitkeep
+!results/
+!results/brfss/
+!results/brfss/.gitkeep
+!results/brfss_oot/
+!results/brfss_oot/.gitkeep
+!results/nhanes/
+!results/nhanes/.gitkeep
+!figures/
+!figures/brfss/
+!figures/brfss/.gitkeep
+!figures/brfss_oot/
+!figures/brfss_oot/.gitkeep
+!figures/nhanes/
+!figures/nhanes/.gitkeep
+!checkpoints/.gitkeep
+
+# Model and array outputs
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.joblib
